@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Blend 是面向中文和英文混合输入的离线输入法。体验自然的中英混输。">
+  <title>Blend — 中英文，自然输入</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <header class="nav wrap">
+    <a class="brand" href="#top" aria-label="Blend home"><span class="mark">B</span> Blend</a>
+    <nav aria-label="主导航">
+      <a href="#demo" data-i="try">在线体验</a>
+      <a href="#features" data-i="features">特点</a>
+      <a href="#install" data-i="install">安装</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="language" class="lang" type="button" aria-label="Switch language">EN</button>
+      <a class="github" href="https://github.com/dingxizheng/blend-pinyin">GitHub ↗</a>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero wrap">
+      <div class="intro">
+        <div class="eyebrow"><span class="dot"></span><span data-i="trial">Windows x64 试用版</span></div>
+        <h1 data-i="headline">中英文，<br>自然输入。</h1>
+        <p class="lead" data-i="lead">一句话里有拼音、英文和数字，照常输入。Blend 帮你排列候选词，随时选择和修正。</p>
+        <div class="hero-actions">
+          <a class="primary" href="#demo" data-i="tryLink">体验输入 →</a>
+          <a class="secondary" href="#install" data-i="download">Windows 安装 ↓</a>
+        </div>
+        <p class="note" data-i="version">版本 0.2.10 · Windows 10/11 x64 · 未签名试用版</p>
+      </div>
+      <div class="preview" aria-label="Blend input preview">
+        <div class="preview-top"><span class="lights"><i></i><i></i><i></i></span><span data-i="preview">输入预览</span><span>Blend</span></div>
+        <div class="preview-body">
+          <p>我今天 WFH，下午有个 appointment。</p>
+          <p>I will be back online around 3 PM.</p>
+          <p>有问题随时 message me。</p>
+          <div class="composition">wanshangyouchris masparty<span class="caret"></span></div>
+          <div class="candidate-strip"><strong><small>1</small> 晚上有 Christmas party</strong><span><small>2</small> 晚上有</span><span>⌄</span></div>
+        </div>
+      </div>
+    </section>
+    <section id="features" class="features">
+      <div class="wrap">
+        <p class="section-label" data-i="why">为日常混输设计</p>
+        <div class="feature-grid">
+          <article><span class="symbol">文 A</span><h2 data-i="f1">中英混输</h2><p data-i="f1p">拼音和英文可以出现在同一句话里。保留产品名、缩写和数字。</p></article>
+          <article><span class="symbol">⌨</span><h2 data-i="f2">随手修正</h2><p data-i="f2p">用方向键选择候选词。刚确认的词可通过 Shift + Space 重新选择。</p></article>
+          <article><span class="symbol">◉</span><h2 data-i="f3">离线运行</h2><p data-i="f3p">Windows 试用版使用本地词库和输入引擎，打字无需联网。</p></article>
+        </div>
+      </div>
+    </section>
+    <section id="demo" class="wrap demo-section">
+      <div><p class="section-label" data-i="play">动手体验</p><h2 class="section-title" data-i="demoTitle">试试混输</h2><p class="muted" data-i="demoDesc">选择示例，按空格确认。此处为交互演示，候选词使用预设示例。</p></div>
+      <div class="demo-card">
+        <div class="demo-controls">
+          <label for="example" data-i="example">选择示例</label>
+          <select id="example"></select>
+          <button id="reset" type="button" data-i="reset">重置</button>
+        </div>
+        <label class="input-label" for="keys" data-i="keys">拼音输入</label>
+        <input id="keys" autocomplete="off" spellcheck="false" aria-describedby="hint">
+        <div id="choices" class="choices" aria-label="候选词"></div>
+        <div class="demo-controls bottom">
+          <button id="accept" type="button" class="primary" data-i="accept">确认首选</button>
+          <button id="recover" type="button" data-i="recover">重新选择</button>
+          <span id="hint" data-i="hint">Space 确认 · ↓ 选择 · Shift + Space 重新选择</span>
+        </div>
+        <div class="draft"><span data-i="draft">已确认</span><p id="output" aria-live="polite"></p></div>
+      </div>
+    </section>
+    <section id="install" class="install-section">
+      <div class="wrap install-grid">
+        <div><p class="section-label" data-i="get">开始使用</p><h2 class="section-title" data-i="installTitle">安装 Blend</h2><p class="muted" data-i="installDesc">Windows x64 试用版安装包目前由项目维护者提供。</p></div>
+        <ol>
+          <li data-i="step1">下载并运行安装包，按提示授予管理员权限。</li>
+          <li data-i="step2">按 Win + Space，选择 Blend。</li>
+          <li data-i="step3">在文本框中输入拼音或英文，按空格确认。</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap footer"><a class="brand" href="#top"><span class="mark">B</span> Blend</a><a href="https://github.com/dingxizheng/blend-pinyin" data-i="source">查看源码与反馈 ↗</a></footer>
+</body>
+</html>
